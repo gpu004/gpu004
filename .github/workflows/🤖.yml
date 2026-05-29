@@ -1,4 +1,4 @@
-name: Update README
+name: Update 📘
 
 on:
   push:
@@ -29,7 +29,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
         run: |
-          go run github.com/muesli/markscribe@d838b6e71dc673e8a3ef248b0e75fbd44ce8cc4c -write README.md README.md.tpl
+          go run github.com/muesli/markscribe@d838b6e71dc673e8a3ef248b0e75fbd44ce8cc4c -write 📘.md 🧩.md.tpl
 
       - name: Create pull request
         id: cpr
@@ -38,12 +38,12 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: readme-scribe/update
           base: main
-          title: Update generated README
-          commit-message: Update generated README
+          title: Update generated 📘
+          commit-message: Update generated 📘
           author: readme-scribe 🤖 <actions@github.com>
           committer: readme-scribe 🤖 <actions@github.com>
           body: |
-            Automated README update from markscribe.
+            Automated 📘 update from markscribe.
           delete-branch: false
 
       - name: Enable auto-merge
