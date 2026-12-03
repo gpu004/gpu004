@@ -23,8 +23,8 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔭 Latest releases I've contributed to
 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/ocaml/0.28.1](https://github.com/hegeldev/hegel/releases/tag/frontends/ocaml/0.28.1), 1 day ago) - 
-- [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 6 days ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.10.4](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.10.4), 2 days ago) - 
+- [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 1 week ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.4.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.4.0), 1 month ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 4 months ago) - database, built by taking inspiration of tigerbeetle
 - [gpu004/automatic-disco](https://github.com/gpu004/automatic-disco) ([v0.1.1](https://github.com/gpu004/automatic-disco/releases/tag/v0.1.1), 6 months ago) - another interpreter in go
@@ -40,7 +40,7 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 - [refactor: make agent mistakes fail CI or the model checker, not code review](https://github.com/gpu004/turbo/pull/12) on [gpu004/turbo](https://github.com/gpu004/turbo) (1 week ago)
 - [fix(go): show why hegel.Test failed when the run errors](https://github.com/hegeldev/hegel/pull/117) on [hegeldev/hegel](https://github.com/hegeldev/hegel) (1 week ago)
 - [fix(napkin): Satisfy Rust 1.100 clippy so CI passes again](https://github.com/gpu004/napkin-math-gpu/pull/44) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (1 week ago)
-- [Enroll projects/napkin-math-gpu](https://github.com/theorem-labs/oss-verify/pull/272) on [theorem-labs/oss-verify](https://github.com/theorem-labs/oss-verify) (1 week ago)
-- [Unify cleanup attestations and publish the seven-workload pilot](https://github.com/gpu004/benchpress/pull/6) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (2 weeks ago)
-- [Keep verify-benchpress map honest for cleanup/reconcile](https://github.com/gpu004/benchpress/pull/5) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (2 weeks ago)
-- [Journal allocation intent and recover interrupted experiments](https://github.com/gpu004/benchpress/pull/4) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (2 weeks ago)
+- [Enroll projects/napkin-math-gpu](https://github.com/theorem-labs/oss-verify/pull/272) on [theorem-labs/oss-verify](https://github.com/theorem-labs/oss-verify) (2 weeks ago)
+- [Unify cleanup attestations and publish the seven-workload pilot](https://github.com/gpu004/benchpress/pull/6) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (3 weeks ago)
+- [Keep verify-benchpress map honest for cleanup/reconcile](https://github.com/gpu004/benchpress/pull/5) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (3 weeks ago)
+- [Journal allocation intent and recover interrupted experiments](https://github.com/gpu004/benchpress/pull/4) on [gpu004/benchpress](https://github.com/gpu004/benchpress) (3 weeks ago)
