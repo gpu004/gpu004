@@ -23,7 +23,7 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔭 Latest releases I've contributed to
 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.10.4](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.10.4), 4 days ago) - 
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.10.4](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.10.4), 5 days ago) - 
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 1 week ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.4.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.4.0), 1 month ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 4 months ago) - database, built by taking inspiration of tigerbeetle
@@ -34,7 +34,7 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔨 My recent Pull Requests
 
-- [chore(lint): clear code comments into ADRs and enforce a ratcheted no-comments rule](https://github.com/gpu004/turbo/pull/17) on [gpu004/turbo](https://github.com/gpu004/turbo) (1 week ago)
+- [chore(lint): clear code comments into ADRs and enforce a ratcheted no-comments rule](https://github.com/gpu004/turbo/pull/17) on [gpu004/turbo](https://github.com/gpu004/turbo) (2 weeks ago)
 - [chore(deps): clear all npm audit findings, including 2 critical](https://github.com/gpu004/turbo/pull/14) on [gpu004/turbo](https://github.com/gpu004/turbo) (2 weeks ago)
 - [refactor: replace zod with Effect so the broker runs against an in-memory store](https://github.com/gpu004/turbo/pull/13) on [gpu004/turbo](https://github.com/gpu004/turbo) (2 weeks ago)
 - [refactor: make agent mistakes fail CI or the model checker, not code review](https://github.com/gpu004/turbo/pull/12) on [gpu004/turbo](https://github.com/gpu004/turbo) (2 weeks ago)
