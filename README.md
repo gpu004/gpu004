@@ -23,7 +23,7 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔭 Latest releases I've contributed to
 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.0](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.0), 2 days ago) - 
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.1](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.1), today) - 
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 2 weeks ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.4.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.4.0), 2 months ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
@@ -34,11 +34,11 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔨 My recent Pull Requests
 
-- [Enforce byte-for-byte parity of vendored Zig sources against pinned submodule](https://github.com/gpu004/6666/pull/17) on [gpu004/6666](https://github.com/gpu004/6666) (6 days ago)
-- [Align AGENTS.md with Stdlib-only core and enforce in check_toolchain_sync](https://github.com/gpu004/6666/pull/16) on [gpu004/6666](https://github.com/gpu004/6666) (6 days ago)
-- [Extract shared State_machine_builders module for tests and bench](https://github.com/gpu004/6666/pull/15) on [gpu004/6666](https://github.com/gpu004/6666) (6 days ago)
-- [Dedupe redundant imported timestamp validation and pin precedence](https://github.com/gpu004/6666/pull/14) on [gpu004/6666](https://github.com/gpu004/6666) (6 days ago)
-- [Fix QCheck list-size generator compatibility across QCheck < 0.90 and >= 0.90](https://github.com/gpu004/6666/pull/13) on [gpu004/6666](https://github.com/gpu004/6666) (6 days ago)
+- [Enforce byte-for-byte parity of vendored Zig sources against pinned submodule](https://github.com/gpu004/6666/pull/17) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
+- [Align AGENTS.md with Stdlib-only core and enforce in check_toolchain_sync](https://github.com/gpu004/6666/pull/16) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
+- [Extract shared State_machine_builders module for tests and bench](https://github.com/gpu004/6666/pull/15) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
+- [Dedupe redundant imported timestamp validation and pin precedence](https://github.com/gpu004/6666/pull/14) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
+- [Fix QCheck list-size generator compatibility across QCheck < 0.90 and >= 0.90](https://github.com/gpu004/6666/pull/13) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
 - [Enforce deterministic Stdlib-only core boundary and pinned submodule](https://github.com/gpu004/6666/pull/12) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
 - [Enforce OxCaml toolchain pins, CI opam-exec, and doc/manifest sync](https://github.com/gpu004/6666/pull/11) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
 - [Enforce Result_code exhaustiveness and pinned tigerbeetle.zig parity](https://github.com/gpu004/6666/pull/10) on [gpu004/6666](https://github.com/gpu004/6666) (1 week ago)
