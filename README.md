@@ -43,6 +43,3 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 - [perf(run): Run plans on every core](https://github.com/gpu004/openchaos/pull/15) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
 - [feat(plug-ins): Add Hegel and Ephyra as separate crates](https://github.com/gpu004/openchaos/pull/14) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
 - [refactor(core): Run real tokio code on turmoil instead of a model](https://github.com/gpu004/openchaos/pull/13) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [chore(verify): Remove the Rattle proof and its test vectors](https://github.com/gpu004/openchaos/pull/12) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [ci(bench): Keep every main baseline and pin the benchmark toolchain](https://github.com/gpu004/openchaos/pull/11) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [refactor: Replace explanatory comments with clearer names](https://github.com/gpu004/openchaos/pull/10) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
