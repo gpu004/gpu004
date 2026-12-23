@@ -23,10 +23,10 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔭 Latest releases I've contributed to
 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/ocaml/0.29.0](https://github.com/hegeldev/hegel/releases/tag/frontends/ocaml/0.29.0), 1 day ago) - 
-- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.1.0](https://github.com/gpu004/openchaos/releases/tag/v0.1.0), 1 day ago) - 
-- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 2 days ago) - Techniques and numbers for estimating system's performance from first-principles
-- [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 3 weeks ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/ocaml/0.29.0](https://github.com/hegeldev/hegel/releases/tag/frontends/ocaml/0.29.0), 2 days ago) - 
+- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.1.0](https://github.com/gpu004/openchaos/releases/tag/v0.1.0), 2 days ago) - 
+- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 3 days ago) - Techniques and numbers for estimating system's performance from first-principles
+- [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 4 weeks ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
 - [gpu004/automatic-disco](https://github.com/gpu004/automatic-disco) ([v0.1.1](https://github.com/gpu004/automatic-disco/releases/tag/v0.1.1), 6 months ago) - another interpreter in go
 - [gpu004/config](https://github.com/gpu004/config) ([v0.1.4](https://github.com/gpu004/config/releases/tag/v0.1.4), 6 months ago) - My configuration files and tools
@@ -35,11 +35,3 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔨 My recent Pull Requests
 
-- [feat(core): Add a one-way network cut](https://github.com/gpu004/openchaos/pull/20) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [perf(core): Try a plan that passed only once while shrinking](https://github.com/gpu004/openchaos/pull/19) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [ci(codspeed): Run the benchmarks on one core](https://github.com/gpu004/openchaos/pull/18) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [feat(deps): Use turmoil main and re-export it](https://github.com/gpu004/openchaos/pull/17) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [feat(run): Simulate std::time as well](https://github.com/gpu004/openchaos/pull/16) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [perf(run): Run plans on every core](https://github.com/gpu004/openchaos/pull/15) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [feat(plug-ins): Add Hegel and Ephyra as separate crates](https://github.com/gpu004/openchaos/pull/14) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
-- [refactor(core): Run real tokio code on turmoil instead of a model](https://github.com/gpu004/openchaos/pull/13) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
