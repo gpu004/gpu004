@@ -23,9 +23,9 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔭 Latest releases I've contributed to
 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.5](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.5), today) - 
-- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.1.0](https://github.com/gpu004/openchaos/releases/tag/v0.1.0), 2 days ago) - 
-- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 3 days ago) - Techniques and numbers for estimating system's performance from first-principles
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.5](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.5), 1 day ago) - 
+- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.1.0](https://github.com/gpu004/openchaos/releases/tag/v0.1.0), 3 days ago) - 
+- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 4 days ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 4 weeks ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
 - [gpu004/automatic-disco](https://github.com/gpu004/automatic-disco) ([v0.1.1](https://github.com/gpu004/automatic-disco/releases/tag/v0.1.1), 6 months ago) - another interpreter in go
