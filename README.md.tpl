@@ -2,20 +2,25 @@ Creator of [openchaos](https://github.com/gpu004/openchaos). Creator of ropeman.
 
 Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@bobo5), or [my site I guess](https://dahiya.pages.dev/)
 
+Reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openchaos/blob/main/TROPHIES.md) in 2026, including gVisor, Pingora and vLLM router. 66 are fixed so far.
+
 ## Current Projects
 
 ### Products
 
-- **[openchaos](https://github.com/gpu004/openchaos)** — Open-source deterministic simulation and property-based testing — exhaustively explore your system in simulation, inject faults, and get a perfect repro of every failure
-- **[rope-man](https://github.com/gpu004/rope-man)** — Terminal reimplementation of Armin Ronacher's rope-man game, built with OpenTUI
-- **[dusty](https://github.com/gpu004/dusty)** — Market maker simulation with spread and PnL modeling
+- **[openchaos](https://github.com/gpu004/openchaos)** — Finds the shortest sequence of crashes and network cuts that breaks your tokio code. It reproduces [a real openraft bug](https://github.com/databendlabs/openraft/issues/2167)
+- **[napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu)** — Numbers and techniques for estimating GPU performance from first principles, measured on A100, H100, B200 and B300
+- **[turbo](https://github.com/gpu004/turbo)** — Distributed job queue that stores each queue as one JSON object in Cloudflare R2, with the commit protocol modeled in TLA+
 
 ### Everything Else
 
-- **[1millionspheres](https://github.com/gpu004/1millionspheres)** — PBR Three.js demo with 1,000,000 unique spheres
-- **[automatic-disco](https://github.com/gpu004/automatic-disco)** — Tree-walking interpreter in Go
+- **[dst-in-wasm](https://github.com/gpu004/dst-in-wasm)** — Deterministic simulation testing on Durable Objects: a Raft-style cluster in WASM, with up to 40 objects searching seeds in parallel
+- **[6666](https://github.com/gpu004/6666)** — Experimental OCaml rewrite of TigerBeetle's ledger state machine
+- **[benchpress](https://github.com/gpu004/benchpress)** — Benchmarks how long cloud sandboxes (Tesser, Modal, E2B) take to return a verified result
+- **[tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert)** — DOOM-style FPS where you escape a corporate office to make it to a Taylor Swift concert, written in both TypeScript and C++
+- **[untrap-for-instagram](https://github.com/gpu004/untrap-for-instagram)** — Browser extension that keeps Instagram DMs and stories and hides the feed
+- **[rope-man](https://github.com/gpu004/rope-man)** — Armin Ronacher's rope-man game in your terminal, built with OpenTUI. Try `bunx ropeman`
 - **[config](https://github.com/gpu004/config)** — My configuration files and tools
-- **[6666](https://github.com/gpu004/6666)** — High-performance OLTP database in OCaml, inspired by TigerBeetle
 
 ---
 
