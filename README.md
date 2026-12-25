@@ -40,6 +40,7 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 #### 🔨 My recent Pull Requests
 
+- [fix: end the frame when the player leaves a floor](https://github.com/gpu004/tyler-swift-concert/pull/2) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (today)
 - [feat(profiles): Remeasure all four GPUs and update Modal prices](https://github.com/gpu004/napkin-math-gpu/pull/53) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
 - [feat(tooling): Give each agent its own worktree and a server for heavy work](https://github.com/gpu004/napkin-math-gpu/pull/52) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
 - [feat(scripts): Give agents one way to start, test and land work](https://github.com/gpu004/openchaos/pull/21) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (today)
