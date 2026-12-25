@@ -35,3 +35,7 @@ Checkout my [Twitter](https://x.com/gpu004), [YouTube](https://www.youtube.com/@
 
 #### 🔨 My recent Pull Requests
 
+- [feat(profiles): Remeasure all four GPUs and update Modal prices](https://github.com/gpu004/napkin-math-gpu/pull/53) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
+- [feat(tooling): Give each agent its own worktree and a server for heavy work](https://github.com/gpu004/napkin-math-gpu/pull/52) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
+- [feat(scripts): Give agents one way to start, test and land work](https://github.com/gpu004/openchaos/pull/21) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (today)
+- [crane-stm: fix or_ wakeups, or_ serializability, and exceptions from inconsistent reads](https://github.com/bloomberg/crane/pull/137) on [bloomberg/crane](https://github.com/bloomberg/crane) (today)
