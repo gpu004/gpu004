@@ -28,9 +28,9 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 #### 🔭 Latest releases I've contributed to
 
-- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.2.0](https://github.com/gpu004/openchaos/releases/tag/v0.2.0), today) - 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.5](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.5), 2 days ago) - 
-- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 5 days ago) - Techniques and numbers for estimating system's performance from first-principles
+- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.2.0](https://github.com/gpu004/openchaos/releases/tag/v0.2.0), 1 day ago) - 
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.5](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.5), 3 days ago) - 
+- [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 6 days ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 1 month ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
 - [gpu004/automatic-disco](https://github.com/gpu004/automatic-disco) ([v0.1.1](https://github.com/gpu004/automatic-disco/releases/tag/v0.1.1), 7 months ago) - another interpreter in go
@@ -40,8 +40,8 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 #### 🔨 My recent Pull Requests
 
-- [fix: end the frame when the player leaves a floor](https://github.com/gpu004/tyler-swift-concert/pull/2) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (today)
-- [feat(profiles): Remeasure all four GPUs and update Modal prices](https://github.com/gpu004/napkin-math-gpu/pull/53) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
-- [feat(tooling): Give each agent its own worktree and a server for heavy work](https://github.com/gpu004/napkin-math-gpu/pull/52) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (today)
-- [feat(scripts): Give agents one way to start, test and land work](https://github.com/gpu004/openchaos/pull/21) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (today)
-- [crane-stm: fix or_ wakeups, or_ serializability, and exceptions from inconsistent reads](https://github.com/bloomberg/crane/pull/137) on [bloomberg/crane](https://github.com/bloomberg/crane) (today)
+- [fix: end the frame when the player leaves a floor](https://github.com/gpu004/tyler-swift-concert/pull/2) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (1 day ago)
+- [feat(profiles): Remeasure all four GPUs and update Modal prices](https://github.com/gpu004/napkin-math-gpu/pull/53) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (1 day ago)
+- [feat(tooling): Give each agent its own worktree and a server for heavy work](https://github.com/gpu004/napkin-math-gpu/pull/52) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (1 day ago)
+- [feat(scripts): Give agents one way to start, test and land work](https://github.com/gpu004/openchaos/pull/21) on [gpu004/openchaos](https://github.com/gpu004/openchaos) (1 day ago)
+- [crane-stm: fix or_ wakeups, or_ serializability, and exceptions from inconsistent reads](https://github.com/bloomberg/crane/pull/137) on [bloomberg/crane](https://github.com/bloomberg/crane) (1 day ago)
