@@ -40,6 +40,8 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 #### 🔨 My recent Pull Requests
 
+- [feat(typescript): make launching coworkers the way to beat the clock](https://github.com/gpu004/tyler-swift-concert/pull/4) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (today)
+- [test: catch attacks that reach around wall corners](https://github.com/gpu004/tyler-swift-concert/pull/3) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (today)
 - [fix: end the frame when the player leaves a floor](https://github.com/gpu004/tyler-swift-concert/pull/2) on [gpu004/tyler-swift-concert](https://github.com/gpu004/tyler-swift-concert) (1 day ago)
 - [feat(profiles): Remeasure all four GPUs and update Modal prices](https://github.com/gpu004/napkin-math-gpu/pull/53) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (1 day ago)
 - [feat(tooling): Give each agent its own worktree and a server for heavy work](https://github.com/gpu004/napkin-math-gpu/pull/52) on [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) (1 day ago)
