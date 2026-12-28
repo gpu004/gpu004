@@ -28,8 +28,8 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 #### 🔭 Latest releases I've contributed to
 
+- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/java/0.16.4](https://github.com/hegeldev/hegel/releases/tag/frontends/java/0.16.4), today) - 
 - [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.2.0](https://github.com/gpu004/openchaos/releases/tag/v0.2.0), 3 days ago) - 
-- [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/go/v0.11.5](https://github.com/hegeldev/hegel/releases/tag/frontends/go/v0.11.5), 5 days ago) - 
 - [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 1 week ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 1 month ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
