@@ -10,6 +10,7 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 - **[openchaos](https://github.com/gpu004/openchaos)** — Finds the shortest sequence of crashes and network cuts that breaks your tokio code. It reproduces [a real openraft bug](https://github.com/databendlabs/openraft/issues/2167)
 - **[napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu)** — How to estimate GPU performance from first principles, with numbers measured on A100, H100, B200 and B300
+- **[gpu-tester](https://github.com/gpu004/gpu-tester)** — Checks whether a GPU gives the right answers. [Try it on yours](https://gpu-tester.pages.dev), in the browser
 - **[turbo](https://github.com/gpu004/turbo)** — Distributed job queue that stores each queue as one JSON object in Cloudflare R2. The commit protocol is modeled in TLA+
 
 ### Everything Else
@@ -29,7 +30,7 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 #### 🔭 Latest releases I've contributed to
 
 - [hegeldev/hegel](https://github.com/hegeldev/hegel) ([frontends/java/0.16.4](https://github.com/hegeldev/hegel/releases/tag/frontends/java/0.16.4), 1 day ago) - 
-- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.2.0](https://github.com/gpu004/openchaos/releases/tag/v0.2.0), 4 days ago) - 
+- [gpu004/openchaos](https://github.com/gpu004/openchaos) ([v0.2.0](https://github.com/gpu004/openchaos/releases/tag/v0.2.0), 4 days ago) - Finds the shortest sequence of crashes and network cuts that breaks your tokio code.
 - [gpu004/napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu) ([v0.5.0](https://github.com/gpu004/napkin-math-gpu/releases/tag/v0.5.0), 1 week ago) - Techniques and numbers for estimating system's performance from first-principles
 - [gpu004/turbo](https://github.com/gpu004/turbo) ([v0.2.0](https://github.com/gpu004/turbo/releases/tag/v0.2.0), 1 month ago) - creating queue service on top of r2, inspired by the turbopuffer queue service new implementation
 - [gpu004/6666](https://github.com/gpu004/6666) ([v0.3.0](https://github.com/gpu004/6666/releases/tag/v0.3.0), 5 months ago) - database, built by taking inspiration of tigerbeetle
