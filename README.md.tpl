@@ -8,7 +8,7 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 ### Products
 
-- **[openchaos](https://github.com/gpu004/openchaos)** — Finds the shortest sequence of crashes and network cuts that breaks your tokio code. It reproduces [a real openraft bug](https://github.com/databendlabs/openraft/issues/2167)
+- **[openchaos](https://github.com/gpu004/openchaos)** — Finds the shortest sequence of crashes and network cuts that breaks your tokio code. It reproduces [a real openraft bug](https://github.com/databendlabs/openraft/issues/2167). [openchaøs.pages.dev](https://xn--openchas-c5a.pages.dev)
 - **[napkin-math-gpu](https://github.com/gpu004/napkin-math-gpu)** — How to estimate GPU performance from first principles, with numbers measured on A100, H100, B200 and B300
 - **[gpu-tester](https://github.com/gpu004/gpu-tester)** — Checks whether a GPU gives the right answers. [Try it on yours](https://gpu-tester.pages.dev), in the browser
 - **[turbo](https://github.com/gpu004/turbo)** — Distributed job queue that stores each queue as one JSON object in Cloudflare R2. The commit protocol is modeled in TLA+
