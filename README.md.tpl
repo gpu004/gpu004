@@ -15,6 +15,7 @@ I reported [130 bugs in 31 open-source projects](https://github.com/gpu004/openc
 
 ### Everything Else
 
+- **[revival](https://github.com/gpu004/revival)** — Puts 385 old projects back in the year they were released to see if they still run. 320 do. [Try it](https://tushar-revival.pages.dev)
 - **[dst-in-wasm](https://github.com/gpu004/dst-in-wasm)** — Deterministic simulation testing on Durable Objects. Up to 40 of them run a simulated Raft-style cluster in WASM, each trying different seeds
 - **[6666](https://github.com/gpu004/6666)** — Experimental OCaml rewrite of TigerBeetle's ledger state machine
 - **[benchpress](https://github.com/gpu004/benchpress)** — Times how long cloud sandboxes (Tesser, Modal, E2B) take to run a short command and return a verified result
